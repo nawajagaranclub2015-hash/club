@@ -1,0 +1,9 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ক্লাব ম্যানেজমেন্ট</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><h1 id="clubTitle">ক্লাব ম্যানেজমেন্ট</h1><p>সদস্য, মাসিক চাঁদা ও আয়-ব্যয়ের হিসাব</p></header>
+<main>
+<section id="public" class="panel"><h2>সদস্য হওয়ার আবেদন</h2><form id="applyForm"><label>পূর্ণ নাম<input name="full_name" required maxlength="100"></label><label>ফোন নম্বর<input name="phone" required maxlength="20"></label><label>ইমেইল (ঐচ্ছিক)<input name="email" type="email"></label><label>ঠিকানা (ঐচ্ছিক)<textarea name="address" maxlength="300"></textarea></label><button>আবেদন জমা দিন</button><p id="applyMsg"></p></form></section>
+<section id="login" class="panel"><h2>অ্যাডমিন লগইন</h2><form id="loginForm"><label>Username<input name="username" required></label><label>Password<input name="password" type="password" required></label><button>লগইন</button><p id="loginMsg"></p></form></section>
+<section id="admin" hidden>
+<nav><button data-tab="dashboard">ড্যাশবোর্ড</button><button data-tab="members">সদস্য</button><button data-tab="dues">চাঁদা</button><button data-tab="accounts">আয়-ব্যয়</button><button data-tab="reports">রিপোর্ট</button><button data-tab="settings">সেটিংস</button><button id="logout" class="secondary">লগআউট</button></nav>
+<div id="view" class="panel"></div>
+</section></main><footer>ক্লাবের ব্যক্তিগত তথ্য নিরাপদে রাখুন।</footer><script src="/app.js"></script></body></html>
